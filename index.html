@@ -1,1 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agro Forte - Futuro Sustentável</title>
 
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f9f2;
+      color:#2d2d2d;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1400&q=80');
+      background-size:cover;
+      background-position:center;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero{
+      max-width:800px;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      text-shadow:2px 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .hero p{
+      font-size:1.3rem;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 30px;
+      background:#4CAF50;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#2e7d32;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .titulo h2{
+      font-size:2.5rem;
+      color:#2e7d32;
+      margin-bottom:10px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      color:#388e3c;
+      margin-bottom:15px;
+    }
+
+    .sustentabilidade{
+      background:#dff0d8;
+      border-radius:20px;
+      text-align:center;
+      padding:60px 30px;
+    }
+
+    .sustentabilidade p{
+      max-width:800px;
+      margin:auto;
+      font-size:1.1rem;
+    }
+
+    footer{
+      background:#1b5e20;
+      color:white;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:2.5rem;
+      }
+
+      .hero p{
+        font-size:1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>Agro Forte</h1>
+      <p>
+        Futuro Sustentável: equilíbrio entre produção e meio ambiente.
+      </p>
+
+      <a href="#sobre" class="btn">Saiba Mais</a>
+    </div>
+  </header>
+
+  <section id="sobre">
+    <div class="titulo">
+      <h2>O Agro e o Futuro</h2>
+      <p>
+        Produzir alimentos com responsabilidade ambiental é o caminho para um mundo melhor.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>🌱 Sustentabilidade</h3>
+        <p>
+          Técnicas agrícolas modernas reduzem impactos ambientais e preservam recursos naturais.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🚜 Tecnologia no Campo</h3>
+        <p>
+          Inovação e automação aumentam a produtividade e diminuem desperdícios.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>💧 Preservação da Água</h3>
+        <p>
+          Sistemas inteligentes de irrigação garantem economia e eficiência hídrica.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>🌎 Equilíbrio Ambiental</h3>
+        <p>
+          O agro sustentável protege o solo, a biodiversidade e o futuro das próximas gerações.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="sustentabilidade">
+      <h2>Compromisso com o Meio Ambiente</h2>
+      <br>
+
+      <p>
+        O desenvolvimento sustentável no agronegócio busca unir crescimento econômico,
+        produção eficiente e preservação ambiental. O futuro do planeta depende da
+        harmonia entre tecnologia, natureza e responsabilidade social.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      © 2026 Agro Forte | Futuro Sustentável
+    </p>
+  </footer>
+
+</body>
+</html>
